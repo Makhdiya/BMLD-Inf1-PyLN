@@ -1,9 +1,10 @@
-# Kindessterblichkeitssrate
-Python Leistungsnachweis
+# Veränderung der Kindersterblichkeit
+Python Leistungsnachweis (BMLD Informatik 1)
 ## Team
 Am Projekt arbeiten
 - Ratshana Kumararasa (kumarrat@students.zhaw.ch)
 - Giuliana Stifani (stifagiu@students.zhaw.ch)
 - Makhdiyabonu Imamjonova (imamjmak@students.zhaw.ch)
 ## Projektidee
-Wie sieht die Kindessterblichkeitsrate in den letzten 10 Jahren aus und in welchen Ländern ist sie gestiegen resp. gesunken.
+- Wie hat sich die Kindersterblichkeit in den letzten 10 Jahren (2014-2024) entwickelt?
+- In welchen Ländern ist sie am stärksten gesunken, in welchen ist sie gestiegen?
