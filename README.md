@@ -8,3 +8,5 @@ Am Projekt arbeiten
 ## Fragestellungen
 - Wie hat sich die Kindersterblichkeit in den letzten 10 Jahren (2014-2024) entwickelt?
 - In welchen Ländern ist sie am stärksten gesunken, in welchen ist sie gestiegen?
+## Datenquelle
+- `child-mortality.csv` von [Our World in Data](https://ourworldindata.org/grapher/child-mortality)
