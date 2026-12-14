@@ -9,5 +9,7 @@ Am Projekt arbeiten
 - Wie hat sich die Kindersterblichkeit in den letzten 10 Jahren (2014-2024) entwickelt?
 - In welchen Ländern ist sie am stärksten gesunken, in welchen ist sie gestiegen?
 - Unterscheidet sich die Entwicklung zwischen armen und reichen Ländern bzw. zwischen den Kontinenten?
+- Gibt es einen Zusammenhang zwischen dem Wohlstand eines Landes (BIP pro Kopf) und der Kindersterblichkeit?
 ## Datenquelle
 - `child-mortality.csv` von [Our World in Data](https://ourworldindata.org/grapher/child-mortality)
+- `gpd-per-capita-worldbank.csv` von [Our World in Data](https://ourworldindata.org/grapher/gdp-per-capita-worldbank)
