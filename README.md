@@ -12,4 +12,4 @@ Am Projekt arbeiten
 - Gibt es einen Zusammenhang zwischen dem Wohlstand eines Landes (BIP pro Kopf) und der Kindersterblichkeit?
 ## Datenquelle
 - `child-mortality.csv` von [Our World in Data](https://ourworldindata.org/grapher/child-mortality)
-- `gpd-per-capita-worldbank.csv` von [Our World in Data](https://ourworldindata.org/grapher/gdp-per-capita-worldbank)
+- `gdp-per-capita-worldbank.csv` von [Our World in Data](https://ourworldindata.org/grapher/gdp-per-capita-worldbank)
